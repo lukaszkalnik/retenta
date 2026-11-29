@@ -11,7 +11,8 @@ in since Anki 23.10 and in AnkiDroid), sync via AnkiWeb, typed answers, cloze an
 ## Workflow
 1. Create a Claude Project, e.g. "Deutsch". Its instructions define the note type,
    the TSV column order, tag conventions and the German conventions below.
-2. Ask in a chat inside the Project, e.g. "30 cards on two-way prepositions, A2".
+2. Ask in a chat inside the Project, e.g. "20 cloze cards on Konjunktiv I in reported speech".
+   At C1–C2 the first step is a short grammar diagnostic; its gaps go into Claude's memory and drive the batches.
 3. Claude returns a TSV file (or a code block to save as `.tsv`).
 4. Import it into Anki desktop (File → Import) or AnkiDroid. If the audio is
    generated outside Anki, import a `.apkg` instead, built locally from the TSV and the audio files.

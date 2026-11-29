@@ -5,6 +5,6 @@
 #guid column:1
 #tags column:9
 #columns:id	Polish	German	Plural	Forms	Example_DE	Example_PL	Notes	Tags
-plde-a2-tisch	stół	der Tisch	die Tische		Das Buch liegt auf dem Tisch.	Książka leży na stole.		topic::dom level::A2 batch::sample
-plde-a2-fahren	jechać	fahren	—	fährt, fuhr, ist gefahren	Ich fahre morgen nach Berlin.	Jutro jadę do Berlina.	Ruch pojazdem; perfekt z sein.	topic::podroze level::A2 batch::sample
-plde-a2-helfen	pomagać (komuś)	helfen + D	—	hilft, half, hat geholfen	Kannst du mir helfen?	Możesz mi pomóc?	Po helfen celownik, nie biernik.	grammar::dativ level::A2 batch::sample
+plde-c1-in-betracht-ziehen	wziąć coś pod uwagę (rozważyć)	etwas in Betracht ziehen		zieht in Betracht, zog in Betracht, hat in Betracht gezogen	Wir sollten auch andere Lösungen in Betracht ziehen.	Powinniśmy rozważyć także inne rozwiązania.	Nomen-Verb-Verbindung; podobnie: berücksichtigen.	topic::nomen-verb-verbindungen level::C1 batch::sample
+plde-c1-insolvenz	upadłość (termin prawny)	die Insolvenz	die Insolvenzen		Das Unternehmen musste Insolvenz anmelden.	Firma musiała ogłosić upadłość.	Też: der Konkurs (= upadłość, nie konkurs!). Konkurs po polsku = der Wettbewerb.	topic::wirtschaft topic::falsche-freunde level::C1 batch::sample
+plde-c1-abhaengen-von	zależeć od czegoś	abhängen von + D		hängt ab, hing ab, hat abgehangen	Das hängt ganz von den Umständen ab.	To zależy całkowicie od okoliczności.	Czasownik rozdzielny; perfekt: hat abgehangen (nie: abgehängt).	grammar::rektion level::C1 batch::sample

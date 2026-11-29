@@ -5,6 +5,6 @@
 #guid column:1
 #tags column:5
 #columns:id	Text	Polish	Notes	Tags
-plde-a2-cloze-bei-tante-1	Ich wohne bei {{c1::meiner}} Tante.	Mieszkam u mojej cioci.	bei + celownik; die Tante → meiner.	grammar::dativ level::A2 batch::sample
-plde-a2-cloze-mit-bruder-1	Ich fahre mit {{c1::meinem}} Bruder.	Jadę z moim bratem.	mit + celownik; der Bruder → meinem.	grammar::dativ level::A2 batch::sample
-plde-a2-cloze-auf-tisch-1	Ich lege das Buch auf {{c1::den}} Tisch.	Kładę książkę na stół.	auf + biernik przy kierunku (wohin?); der Tisch → den.	grammar::wechselpraepositionen level::A2 batch::sample
+plde-c1-cloze-konj1-habe-1	Der Minister sagte, er {{c1::habe}} davon nichts gewusst.	Minister powiedział, że nic o tym nie wiedział.	Mowa zależna: Konjunktiv I (er habe), bo różni się od indikativu (er hat).	grammar::konjunktiv-1 level::C1 batch::sample
+plde-c1-cloze-trotz-wetter-1	Trotz des {{c1::schlechten}} Wetters fand das Konzert statt.	Mimo złej pogody koncert się odbył.	trotz + Genitiv; po rodzajniku określonym w dopełniaczu końcówka -en.	grammar::adjektivdeklination grammar::genitiv level::C1 batch::sample
+plde-c1-cloze-n-dekl-praktikant-1	Wir haben gestern mit dem {{c1::Praktikanten}} gesprochen.	Wczoraj rozmawialiśmy z praktykantem.	n-Deklination: der Praktikant → dem Praktikanten.	grammar::n-deklination level::C1 batch::sample

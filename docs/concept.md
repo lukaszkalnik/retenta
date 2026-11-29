@@ -2,6 +2,8 @@
 
 ## Goal
 Learn German from Polish with spaced repetition and Claude-written content.
+Level: C1–C2 with some holes in grammar, so the focus is filling grammar gaps
+and advanced vocabulary (collocations, Nomen-Verb-Verbindungen, register).
 No gamification: no streaks, XP or badges. Claude writes the material:
 cards, exercises, explanations and new batches aimed at weak spots.
 
