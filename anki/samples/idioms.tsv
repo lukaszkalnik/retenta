@@ -1,0 +1,10 @@
+#separator:tab
+#html:true
+#notetype:Retenta Idiom PL-DE
+#deck:Deutsch
+#guid column:1
+#tags column:9
+#columns:id	Meaning_PL	Example_PL	Idiom	Variants	Example_DE	Notes	Reverse	Tags
+plde-c1-idiom-reinen-wein	powiedzieć komuś całą prawdę, bez ogródek	Musisz mu wreszcie powiedzieć całą prawdę o projekcie.	jemandem reinen Wein einschenken	jemandem klaren Wein einschenken	Du musst ihm endlich reinen Wein über das Projekt einschenken.	Zwykle o prawdzie nieprzyjemnej; styl neutralny.		topic::idiome level::C1 batch::sample
+plde-c1-idiom-lange-bank	odkładać coś na święty nigdy (pot.)	Ten problem od lat odkłada się na święty nigdy.	etwas auf die lange Bank schieben	etwas auf die lange Bank verschieben	Dieses Problem wird seit Jahren auf die lange Bank geschoben.	Bierne: auf die lange Bank geschoben werden.		topic::idiome level::C1 batch::sample
+plde-c1-idiom-holzweg	być w błędzie, iść złą drogą (w myśleniu)	Jeśli myślisz, że to rozwiąże problem, jesteś w błędzie.	auf dem Holzweg sein	sich auf dem Holzweg befinden	Wenn du glaubst, dass das das Problem löst, bist du auf dem Holzweg.	Dosłownie: na leśnej drodze, która nigdzie nie prowadzi.	y	topic::idiome level::C1 batch::sample

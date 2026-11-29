@@ -19,12 +19,14 @@ in since Anki 23.10 and in AnkiDroid), sync via AnkiWeb, typed answers, cloze an
 5. Sync. Study on the phone.
 
 ## Note types
-Two note types, defined in full in [`anki/note-types.md`](../../anki/note-types.md):
+Three note types, defined in full in [`anki/note-types.md`](../../anki/note-types.md):
 - **`Retenta PL-DE`** for words and phrases. Fields: `Polish`, `German`, `Plural`, `Forms`,
   `Example_DE`, `Example_PL`, `Notes`, `Audio`, `Mistakes`. Cards: **PL → DE** (typed, `{{type:German}}`)
   and **DE → PL** (self-graded, with audio).
 - **`Retenta Cloze PL-DE`** for grammar in sentences, e.g. `Ich wohne bei {{c1::meiner}} Tante.`
   Fields: `Text`, `Polish`, `Notes`, `Mistakes`. Typed cloze (`{{type:cloze:Text}}`), one deletion per note.
+- **`Retenta Idiom PL-DE`** for idioms recalled whole, where several variants can be right.
+  Self-graded (not typed): the back shows the main form plus accepted `Variants`. Optional DE → PL card.
 
 The TSV files use Anki's file headers (`#notetype`, `#deck`, `#guid column`, `#tags column`),
 so import needs no manual field mapping. Each note has a stable id (`plde-…`) as its GUID.

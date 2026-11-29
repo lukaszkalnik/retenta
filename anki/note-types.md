@@ -1,6 +1,6 @@
 # Anki note types
 
-Create the two note types below once in Anki desktop (Tools → Manage Note Types → Add).
+Create the three note types below once in Anki desktop (Tools → Manage Note Types → Add).
 They sync to AnkiDroid. **Field order matters:** the TSV files from Claude fill
 the fields in this order.
 
@@ -100,7 +100,74 @@ If TTS on the back reads the gap instead of the answer on your device, replace
 
 ---
 
-## Styling (same for both note types)
+## 3. `Retenta Idiom PL-DE` (idioms and fixed expressions)
+
+For expressions you want to recall **whole**, where several variants can be correct.
+These cards are **self-graded, not typed**: Anki's typed comparison accepts only one
+exact answer, so it would mark valid variants as wrong. Say the idiom aloud (or write it
+down), then compare with the main form and the listed variants.
+
+Start from **Add: Basic**, rename it, then set the fields and templates.
+
+### Fields (in this order)
+| # | Field | Content |
+|---|---|---|
+| 1 | `Meaning_PL` | Polish equivalent idiom if one exists, otherwise a plain explanation, plus register |
+| 2 | `Example_PL` | Polish sentence whose natural German translation uses the idiom (makes the prompt unambiguous) |
+| 3 | `Idiom` | Main German form, dictionary style: `jemandem reinen Wein einschenken` |
+| 4 | `Variants` | Other correct forms, separated by `; `. Empty if none |
+| 5 | `Example_DE` | German translation of `Example_PL`, using the idiom |
+| 6 | `Notes` | Polish, short: register, origin, traps (a similar Polish idiom that means something else) |
+| 7 | `Reverse` | Any text (e.g. `y`) to also create a DE → PL recognition card. Empty: recall card only |
+| 8 | `Audio` | `[sound:…]` from HyperTTS; empty means device TTS is used |
+| 9 | `Mistakes` | Your wrong versions, typed in during review |
+
+### Card 1: `PL → DE` (recall, self-graded)
+Front template:
+```html
+<div class="prompt">{{Meaning_PL}}</div>
+{{#Example_PL}}<div class="pl">{{Example_PL}}</div>{{/Example_PL}}
+<div class="hint">Cały idiom po niemiecku?</div>
+```
+Back template:
+```html
+{{FrontSide}}
+<hr id=answer>
+<div class="answer">{{Idiom}}</div>
+<div class="audio">{{#Audio}}{{Audio}}{{/Audio}}{{^Audio}}{{tts de_DE:Idiom}}{{/Audio}}</div>
+{{#Variants}}<div class="detail">Też poprawnie: {{Variants}}</div>{{/Variants}}
+{{#Example_DE}}<div class="example">{{Example_DE}} {{tts de_DE:Example_DE}}</div>{{/Example_DE}}
+{{#Notes}}<div class="notes">{{Notes}}</div>{{/Notes}}
+{{#Mistakes}}<div class="mistakes">Twoje błędy: {{Mistakes}}</div>{{/Mistakes}}
+```
+
+### Card 2: `DE → PL` (recognition, only when `Reverse` is filled)
+Front template (an empty front means Anki doesn't create the card):
+```html
+{{#Reverse}}
+<div class="prompt">{{Idiom}}</div>
+<div class="audio">{{#Audio}}{{Audio}}{{/Audio}}{{^Audio}}{{tts de_DE:Idiom}}{{/Audio}}</div>
+{{/Reverse}}
+```
+Back template:
+```html
+{{FrontSide}}
+<hr id=answer>
+<div class="answer">{{Meaning_PL}}</div>
+{{#Example_DE}}<div class="example">{{Example_DE}}<br><span class="pl">{{Example_PL}}</span></div>{{/Example_DE}}
+{{#Notes}}<div class="notes">{{Notes}}</div>{{/Notes}}
+```
+
+### Rating the recall card
+- **Good / Easy:** the main form or any listed variant, grammatically right.
+- **Hard:** right idiom, but a word or form was off (e.g. wrong case after *jemandem*).
+- **Again:** couldn't recall it, or produced a different idiom.
+
+A correct version that isn't listed counts as right. Add it to `Variants`.
+
+---
+
+## Styling (same for all note types)
 ```css
 .card { font-family: system-ui, sans-serif; font-size: 22px; line-height: 1.4;
         text-align: center; color: #1a1a1a; background: #fafafa; padding: 0 12px; }
@@ -112,6 +179,7 @@ If TTS on the back reads the gap instead of the answer on your device, replace
 .pl { color: #666; font-size: 18px; font-style: normal; }
 .notes { margin-top: 14px; font-size: 17px; color: #444; }
 .mistakes { margin-top: 14px; font-size: 17px; color: #b3261e; }
+.hint { margin-top: 18px; font-size: 16px; color: #888; }
 .nightMode .detail, .nightMode .pl, .nightMode .notes { color: #aaa; }
 .nightMode .mistakes { color: #f2b8b5; }
 ```
