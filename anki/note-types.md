@@ -114,7 +114,7 @@ Start from **Add: Basic**, rename it, then set the fields and templates.
 |---|---|---|
 | 1 | `Meaning_PL` | Polish equivalent idiom if one exists, otherwise a plain explanation, plus register |
 | 2 | `Example_PL` | Polish sentence whose natural German translation uses the idiom (makes the prompt unambiguous) |
-| 3 | `Idiom` | Main German form, dictionary style: `jemandem reinen Wein einschenken` |
+| 3 | `Idiom` | Main German form, dictionary style, objects as case questions: `wem reinen Wein einschenken` |
 | 4 | `Variants` | Other correct forms, separated by `; `. Empty if none |
 | 5 | `Example_DE` | German translation of `Example_PL`, using the idiom |
 | 6 | `Notes` | Polish, short: register, origin, traps (a similar Polish idiom that means something else) |
@@ -160,7 +160,7 @@ Back template:
 
 ### Rating the recall card
 - **Good / Easy:** the main form or any listed variant, grammatically right.
-- **Hard:** right idiom, but a word or form was off (e.g. wrong case after *jemandem*).
+- **Hard:** right idiom, but a word or form was off (e.g. a wrong case for the *wem* object).
 - **Again:** couldn't recall it, or produced a different idiom.
 
 A correct version that isn't listed counts as right. Add it to `Variants`.

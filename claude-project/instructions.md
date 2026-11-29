@@ -70,7 +70,8 @@ Columns: `id`, `Polish`, `German`, `Plural`, `Forms`, `Example_DE`, `Example_PL`
 - `Plural`: nouns only, with article: `die Tische`. Uncountable: `—`.
 - `Forms`: only irregular or useful forms: strong verbs `fährt, fuhr, ist gefahren`;
   separable verbs `ruft an, rief an, hat angerufen`; adjectives with irregular comparison.
-- Verbs with case or preposition: include it in `German`, e.g. `helfen + D`, `warten auf + A`.
+- Verbs with case or preposition: include the object as a **case question** (see German conventions),
+  e.g. `wem helfen`, `auf wen warten`, `von wem abhängen`.
 - `Polish` must point to one meaning only; add a disambiguating hint in parentheses if needed:
   `zamek (do drzwi)`.
 - Example sentences: natural, C1 register, ≤ 20 words, in a typical context (news, work, everyday speech).
@@ -109,8 +110,8 @@ Nomen-Verb-Verbindungen or collocations with one clear answer (those go to `Rete
 #columns:id	Meaning_PL	Example_PL	Idiom	Variants	Example_DE	Notes	Reverse	Tags
 ```
 Columns: `id`, `Meaning_PL`, `Example_PL`, `Idiom`, `Variants`, `Example_DE`, `Notes`, `Reverse`, `Tags`.
-- `Idiom`: the most common form, dictionary style, with `jemandem` / `jemanden` / `etwas`
-  written out (not `jdm.` / `jdn.` / `etw.`), so the case is visible.
+- `Idiom`: the most common form, dictionary style, with objects as **case questions**
+  (see German conventions): `wem reinen Wein einschenken`, `wen auf die lange Bank schieben`.
 - `Variants`: only forms that are really in use, separated by `; `. Don't invent variants.
 - `Meaning_PL`: a Polish idiom with the same meaning if one exists (say so if it only partly
   matches), otherwise a short explanation. Add register in parentheses: `(pot.)`, `(książk.)`.
@@ -123,6 +124,10 @@ Columns: `id`, `Meaning_PL`, `Example_PL`, `Idiom`, `Variants`, `Example_DE`, `N
 - Tag with `topic::idiome` plus a topic.
 
 ## German conventions (always)
+- **Placeholders for objects are case questions:** `wer` (Nom), `wessen` (Gen), `wem` (Dat),
+  `wen` (Akk), for people **and things** alike. Never `jemand…` / `etwas` / `jdm.` / `etw.`,
+  and never `was`, because they don't show the case. Examples: `wen in Betracht ziehen`,
+  `wem reinen Wein einschenken`, `wessen Geduld auf die Probe stellen`, `von wem abhängen`.
 - Nouns capitalised; everything else lower case except sentence starts.
 - Write `ä ö ü ß` properly, never `ae/oe/ue/ss` substitutes.
 - Use standard German (Germany), current spelling.
