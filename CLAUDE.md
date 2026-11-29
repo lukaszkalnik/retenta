@@ -14,3 +14,4 @@ A Polish → German learning setup with spaced repetition and Claude-written con
   and [Claude app as the tutor](docs/concepts/claude-chat.md). **Don't scaffold Android code.**
 - Read the concept docs before starting any work.
 - Language pair: **Polish → German**. Explanations for the learner in Polish.
+- **Git:** commit and push directly to `main`. No feature branches or pull requests.
