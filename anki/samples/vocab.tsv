@@ -1,0 +1,10 @@
+#separator:tab
+#html:true
+#notetype:Retenta PL-DE
+#deck:Deutsch
+#guid column:1
+#tags column:9
+#columns:id	Polish	German	Plural	Forms	Example_DE	Example_PL	Notes	Tags
+plde-a2-tisch	stół	der Tisch	die Tische		Das Buch liegt auf dem Tisch.	Książka leży na stole.		topic::dom level::A2 batch::sample
+plde-a2-fahren	jechać	fahren	—	fährt, fuhr, ist gefahren	Ich fahre morgen nach Berlin.	Jutro jadę do Berlina.	Ruch pojazdem; perfekt z sein.	topic::podroze level::A2 batch::sample
+plde-a2-helfen	pomagać (komuś)	helfen + D	—	hilft, half, hat geholfen	Kannst du mir helfen?	Możesz mi pomóc?	Po helfen celownik, nie biernik.	grammar::dativ level::A2 batch::sample

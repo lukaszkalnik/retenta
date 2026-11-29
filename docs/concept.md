@@ -11,7 +11,9 @@ third-party apps can't use its 5-hour or weekly quotas. API use needs a
 separate Claude Console account with prepaid credit. So any design where an
 app calls Claude directly costs extra money and setup for every learner.
 
-## Three paths under evaluation
+## Three paths considered
+
+**Decision: path 2 (Anki + Claude).** Paths 1 and 3 are parked; their pages stay for reference.
 
 ### 1. Standalone app (Retenta) — [details](concepts/standalone-app.md)
 A deterministic Android app: FSRS scheduling, rule-based German grading and
@@ -23,7 +25,7 @@ clipboard or file. The app also exports a learner report to feed back into Claud
   become a product.
 - **Cons:** months of work before it's as good as Anki; sync and desktop come later.
 
-### 2. Anki + Claude-generated content — [details](concepts/anki-claude.md)
+### 2. Anki + Claude-generated content (chosen) — [details](concepts/anki-claude.md)
 A Claude Project whose instructions define an Anki note type and a TSV format.
 Claude writes cards on request, and they're imported into Anki or AnkiDroid,
 which already have FSRS, sync and TTS audio.
@@ -42,8 +44,14 @@ saved data running FSRS, which can also call Claude on your own subscription.
   estimate can't replace spaced repetition; artifact storage and mobile
   support are limits still to check.
 
-## Current recommendation
-1. **Start with path 2** (Anki + Claude Project) to learn right away.
-2. **Experiment with path 3:** build one FSRS flashcard artifact and see how it feels.
-3. **Revisit path 1** only if path 2's gaps keep bothering you: strict
-   typed-answer matching and no automatic weakness loop.
+## Decision
+**Path 2: Anki + Claude-generated content.** Setup:
+1. Create the note types from [`anki/note-types.md`](../anki/note-types.md) and enable FSRS.
+2. Create a Claude Project with [`claude-project/instructions.md`](../claude-project/instructions.md).
+3. Test the import with [`anki/samples/`](../anki/samples/), then ask Claude for the first batch.
+4. Weekly: export flagged and failed cards and have Claude explain them
+   ([feedback loop](concepts/anki-claude.md#feedback-loop)).
+
+A path 3 artifact (FSRS flashcards inside claude.ai) is still worth an experiment.
+Path 1 comes back only if path 2's gaps keep bothering you: strict typed-answer matching
+and no automatic weakness loop.

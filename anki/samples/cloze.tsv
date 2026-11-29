@@ -1,0 +1,10 @@
+#separator:tab
+#html:true
+#notetype:Retenta Cloze PL-DE
+#deck:Deutsch
+#guid column:1
+#tags column:5
+#columns:id	Text	Polish	Notes	Tags
+plde-a2-cloze-bei-tante-1	Ich wohne bei {{c1::meiner}} Tante.	Mieszkam u mojej cioci.	bei + celownik; die Tante → meiner.	grammar::dativ level::A2 batch::sample
+plde-a2-cloze-mit-bruder-1	Ich fahre mit {{c1::meinem}} Bruder.	Jadę z moim bratem.	mit + celownik; der Bruder → meinem.	grammar::dativ level::A2 batch::sample
+plde-a2-cloze-auf-tisch-1	Ich lege das Buch auf {{c1::den}} Tisch.	Kładę książkę na stół.	auf + biernik przy kierunku (wohin?); der Tisch → den.	grammar::wechselpraepositionen level::A2 batch::sample

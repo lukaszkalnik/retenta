@@ -2,10 +2,15 @@
 
 A Polish → German learning setup with spaced repetition and Claude-written content.
 
-- **Status:** still choosing between three paths. See [docs/concept.md](docs/concept.md):
-  1. [Standalone Android app](docs/concepts/standalone-app.md)
-  2. [Anki + Claude-generated content](docs/concepts/anki-claude.md)
-  3. [Claude app (Pro) as the tutor](docs/concepts/claude-chat.md)
-- **No Android code exists yet.** Don't scaffold anything until a path is chosen.
+- **Chosen path: Anki + Claude-generated content.** See [docs/concept.md](docs/concept.md)
+  and [docs/concepts/anki-claude.md](docs/concepts/anki-claude.md).
+- What lives here:
+  - [`anki/note-types.md`](anki/note-types.md): note types, templates, styling;
+  - [`claude-project/instructions.md`](claude-project/instructions.md): Claude Project instructions;
+  - [`anki/samples/`](anki/samples/): sample TSV imports.
+- The TSV format in `claude-project/instructions.md` must match the field order in
+  `anki/note-types.md`. Change both together and update the samples.
+- The other paths are parked: [standalone Android app](docs/concepts/standalone-app.md)
+  and [Claude app as the tutor](docs/concepts/claude-chat.md). **Don't scaffold Android code.**
 - Read the concept docs before starting any work.
-- First language pair: **Polish → German**.
+- Language pair: **Polish → German**. Explanations for the learner in Polish.
