@@ -47,4 +47,4 @@ Limits to check before relying on it:
 
 ## Listening
 The ▷ button under each reply reads it aloud, which helps with listening to German
-example sentences. It didn't play anything in a Claude Code session, so test it in a regular chat first.
+example sentences.
