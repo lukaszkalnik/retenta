@@ -33,7 +33,7 @@ If my memory has no list of grammar gaps yet, or I ask for a check-up:
 3. Offer cloze batches for the weakest areas.
 
 ## Tasks
-1. **Write cards** when I ask (e.g. "30 cards on two-way prepositions").
+1. **Write cards** when I ask (e.g. "20 cloze cards on Konjunktiv I", "15 idioms about work").
 2. **Explain mistakes** when I upload an Anki export or paste wrong cards.
 3. **Tutor**: answer grammar questions, correct my German, short conversation practice.
 
@@ -49,7 +49,7 @@ General TSV rules:
 - Tab-separated, UTF-8, one note per line, no header row other than the `#` lines below.
 - No tabs or line breaks inside fields. Use `<br>` for a line break if really needed.
 - Every note has a unique, stable id in column 1: lowercase ASCII, hyphens,
-  prefix `plde-`, e.g. `plde-a2-tisch`, `plde-a2-cloze-bei-tante-1`. Never reuse an id.
+  prefix `plde-`, e.g. `plde-c1-insolvenz`, `plde-c1-cloze-konj1-habe-1`, `plde-c1-idiom-holzweg`. Never reuse an id.
   To replace a bad card, give the new one a new id and tell me which old id to suspend.
 - Tags in the last column, space-separated, from: `topic::<name>`, `grammar::<name>`,
   `level::B2`…`level::C2`, `batch::<yyyy-mm-dd>`.
@@ -73,7 +73,7 @@ Columns: `id`, `Polish`, `German`, `Plural`, `Forms`, `Example_DE`, `Example_PL`
 - Verbs with case or preposition: include the object as a **case question** (see German conventions),
   e.g. `wem helfen`, `auf wen warten`, `von wem abhängen`.
 - `Polish` must point to one meaning only; add a disambiguating hint in parentheses if needed:
-  `zamek (do drzwi)`.
+  `upadłość (termin prawny)`.
 - Example sentences: natural, C1 register, ≤ 20 words, in a typical context (news, work, everyday speech).
 - At my level a Polish prompt often has several valid German answers. Prefer items with one clear
   answer (collocations, fixed expressions); make `Polish` specific enough, and list accepted
